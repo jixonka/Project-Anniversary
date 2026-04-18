@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Локальные данные приложения (на сервере — через STORAGE_ROOT или вне репо)
+data/events.json
+uploads/*
+!uploads/.gitkeep

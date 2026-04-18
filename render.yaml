@@ -1,0 +1,18 @@
+# Blueprint для Render: https://render.com/docs/blueprint-spec
+# После подключения репозитория Render предложит применить этот файл.
+
+services:
+  - type: web
+    name: anniversary-life-map
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    # Раскомментируйте при подключённом Persistent Disk (платная опция):
+    # disk:
+    #   name: app-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
+    # envVars:
+    #   - key: STORAGE_ROOT
+    #     value: /var/data

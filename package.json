@@ -1,0 +1,16 @@
+{
+  "name": "anniversary-life-map",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Карта воспоминаний с общими фото и событиями",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
