@@ -11,10 +11,10 @@ services:
     envVars:
       - key: NODE_VERSION
         value: "20"
-      # С Persistent Disk раскомментируйте (mountPath как у disk ниже):
-      # - key: STORAGE_ROOT
-      #   value: /var/data
-    # disk:
-    #   name: app-data
-    #   mountPath: /var/data
-    #   sizeGB: 1
+      # Раскомментировано! Persistent Disk подключён
+      - key: STORAGE_ROOT
+        value: /var/data
+    disk:
+      name: app-data
+      mountPath: /var/data
+      sizeGB: 1
