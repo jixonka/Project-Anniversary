@@ -25,23 +25,41 @@
     </main>
 
     <dialog id="event-modal" class="event-modal">
-      <button id="close-modal-btn" type="button" class="close-btn" aria-label="Закрыть">x</button>
       <h2 id="modal-title"></h2>
       <p id="modal-date" class="modal-date"></p>
-      <p id="modal-text"></p>
-      <div id="modal-photos" class="modal-photos">
-        <button id="photo-prev-btn" class="photo-nav-btn" type="button" aria-label="Предыдущее фото">
-          &lt;
-        </button>
-        <img id="modal-photo-active" class="modal-photo-active" alt="Фото события" />
-        <button id="photo-next-btn" class="photo-nav-btn" type="button" aria-label="Следующее фото">
-          &gt;
-        </button>
-      </div>
-      <p id="photo-counter" class="photo-counter"></p>
+      <p id="modal-text" class="modal-description"></p>
+      <section class="event-notes" aria-label="Наши мысли про событие">
+        <label class="event-note-field">
+          <span class="event-note-label">Сема</span>
+          <textarea
+            id="modal-note-sema"
+            rows="3"
+            placeholder="Что Сема думает об этом событии..."
+            readonly
+          ></textarea>
+        </label>
+        <label class="event-note-field">
+          <span class="event-note-label">Эля</span>
+          <textarea
+            id="modal-note-elya"
+            rows="3"
+            placeholder="Что Эля думает об этом событии..."
+            readonly
+          ></textarea>
+        </label>
+      </section>
+      <section class="modal-photos-grid" aria-label="Фотографии события">
+        <div id="modal-photos-grid" class="photos-grid"></div>
+      </section>
       <div class="modal-actions">
         <button id="edit-event-btn" class="primary-btn" type="button">Редактировать</button>
         <button id="delete-event-btn" class="ghost-btn danger-btn" type="button">Удалить</button>
+      </div>
+    </dialog>
+
+    <dialog id="photo-viewer" class="photo-viewer" aria-label="Просмотр фото">
+      <div id="photo-viewer-stage" class="photo-viewer-stage">
+        <img id="photo-viewer-img" class="photo-viewer-img" alt="Фото" />
       </div>
     </dialog>
 
@@ -59,7 +77,15 @@
         </label>
         <label>
           Описание
-          <textarea name="description" rows="4"></textarea>
+          <textarea name="description" rows="4" placeholder="Коротко про это событие..."></textarea>
+        </label>
+        <label>
+          Сема
+          <textarea name="noteSema" rows="3" placeholder="Мысли Семы про событие..."></textarea>
+        </label>
+        <label>
+          Эля
+          <textarea name="noteElya" rows="3" placeholder="Мысли Эли про событие..."></textarea>
         </label>
         <label>
           Фото с компьютера (можно выбрать несколько)
@@ -75,16 +101,6 @@
           В диалоге выбора файлов: несколько сразу — Ctrl+клик по файлам или Shift+клик для диапазона (на Mac: Cmd).
         </p>
         <div id="draft-photos-manager" class="draft-photos-manager">
-          <div id="draft-photos-preview" class="draft-photos-preview no-photo">
-            <button id="draft-photo-prev-btn" class="photo-nav-btn" type="button" aria-label="Предыдущее фото">
-              &lt;
-            </button>
-            <img id="draft-photo-active" class="modal-photo-active" alt="Предпросмотр фото" />
-            <button id="draft-photo-next-btn" class="photo-nav-btn" type="button" aria-label="Следующее фото">
-              &gt;
-            </button>
-          </div>
-          <p id="draft-photo-counter" class="photo-counter"></p>
           <div id="draft-photos-list" class="draft-photos-list"></div>
         </div>
         <div class="coords-row">

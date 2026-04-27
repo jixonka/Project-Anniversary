@@ -22,6 +22,8 @@ const DEFAULT_EVENTS = [
     title: "Наша первая встреча",
     date: "12.03.2021",
     description: "День, когда началась наша история.",
+    noteSema: "",
+    noteElya: "",
     photos: [
       "https://images.unsplash.com/photo-1529634899784-7e0f85f4f2b9?auto=format&fit=crop&w=600&q=80",
     ],
@@ -33,6 +35,8 @@ const DEFAULT_EVENTS = [
     title: "Первое путешествие",
     date: "25.08.2022",
     description: "Невероятные выходные вместе и много счастливых моментов.",
+    noteSema: "",
+    noteElya: "",
     photos: [
       "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=600&q=80",
       "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=600&q=80",
@@ -45,6 +49,8 @@ const DEFAULT_EVENTS = [
     title: "Наша 1-ая годовщина",
     date: "01.04.2026",
     description: "Празднуем еще один прекрасный год нашей жизни вместе.",
+    noteSema: "",
+    noteElya: "",
     photos: [
       "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80",
     ],
