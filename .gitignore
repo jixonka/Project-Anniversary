@@ -7,6 +7,6 @@ node_modules/
 Thumbs.db
 
 # Локальные данные приложения (на сервере — через STORAGE_ROOT или вне репо)
-data/events.json
+#data/events.json
 uploads/*
 !uploads/.gitkeep
